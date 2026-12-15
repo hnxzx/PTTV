@@ -1,17 +1,17 @@
 {
-  "last_update": 1797279598,
+  "last_update": 1797357517,
   "live_channels_total": 1387,
-  "live_channels_ok": 3,
+  "live_channels_ok": 0,
   "live_nodes_total": 2211,
-  "live_lines_out": 3,
+  "live_lines_out": 0,
   "cctv_lines": 0,
-  "sat_lines": 3,
+  "sat_lines": 0,
   "oth_lines": 0,
   "cang_total": 97,
-  "cang_ok": 17,
-  "cang_out": 17,
+  "cang_ok": 18,
+  "cang_out": 18,
   "sources_ok": 5,
   "sources_total": 6,
-  "checked_this_round": 73,
-  "deep_checked": 1
+  "checked_this_round": 42,
+  "deep_checked": 0
 }
