@@ -1,5 +1,5 @@
 {
-  "last_update": 1797635883,
+  "last_update": 1797651387,
   "live_channels_total": 1390,
   "live_channels_ok": 0,
   "live_nodes_total": 2166,
@@ -12,6 +12,6 @@
   "cang_out": 18,
   "sources_ok": 5,
   "sources_total": 6,
-  "checked_this_round": 69,
+  "checked_this_round": 55,
   "deep_checked": 0
 }
